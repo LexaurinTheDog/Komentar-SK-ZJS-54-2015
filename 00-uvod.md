@@ -26,7 +26,7 @@ Komentované znenie je konsolidované znenie účinné od 12. 10. 2021 (verzia `
 - **Úvodné ustanovenia (§ 1 – § 3):** predmet zákona, legislatívne skratky „úrad“ a „medzinárodná zmluva“, výpočet použiteľných ustanovení Viedenského dohovoru a definície jadrovej udalosti, jadrovej škody, jadrového zariadenia, prevádzkovateľa, poistenia, finančnej zábezpeky a prepravy rádioaktívnych materiálov.
 - **Zodpovednosť a jej limity (§ 4 – § 5):** objektívna zodpovednosť prevádzkovateľa, liberačné dôvody, neprevoditeľnosť a výnimka pre dopravcu, súbeh prevádzkovateľov a zariadení, spoluzavinenie poškodeného, limity 300 000 000 eur a 185 000 000 eur a výnimky pre nízke riziko.
 - **Finančné krytie (§ 6):** poistenie a formy finančnej zábezpeky, nezávislosť poisťovateľa, rozsah, trvanie a účel krytia.
-- **Uplatňovanie nárokov (§ 7):** dôkazné bremeno, rozdelenie finančného objemu 50 % / 30 % / 20 % podľa obdobia uplatnenia, záverečné zúčtovanie, trojročná premlčacia doba a desaťročná zánikova lehota.
+- **Uplatňovanie nárokov (§ 7):** dôkazné bremeno, rozdelenie finančného objemu 50 % / 30 % / 20 % podľa obdobia uplatnenia, záverečné zúčtovanie, trojročná premlčacia doba a desaťročná zániková lehota.
 - **Verejnoprávna časť (§ 8 – § 11):** preukazovanie krytia v povoľovacom konaní, oznamovacie povinnosti, overovanie oprávnenosti poskytovateľa cez Národnú banku Slovenska, verejné oznámenie jadrovej udalosti, pokuty a kontrola.
 - **Spoločné, prechodné a zrušovacie ustanovenia (§ 12 – § 14):** subsidiarita Občianskeho zákonníka, lehota na preukázanie krytia existujúcimi prevádzkovateľmi a zrušenie vyhlášky č. 47/2006 Z. z.
 
